@@ -20,6 +20,7 @@ FOLDER_ROOT = "./docs/data"
 
 PLAYLISTS = {
     "Most Recent": "",
+    "Advent | The Light has come": "Special Series",
     "Origins" : "Sermon Series",
     "A New Way To Be Human": "Sermon Series",
     "2 Timothy": "Sermon Series",
@@ -35,11 +36,12 @@ PLAYLISTS = {
 }
 
 REFRESH_PLAYLIST = [
-    "Origins",
+    "Advent | The Light has come",
+    # "Origins",
     # "A New Way To Be Human",
     # "2 Timothy",
     # "Mark",
-    # "Advent",
+    "Advent",
     # "The Parables of Jesus",
     # "This is Reality",
     # "The Attributes of God",
